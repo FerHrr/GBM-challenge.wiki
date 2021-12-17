@@ -14,5 +14,5 @@ La aplicación está desarrollada con las siguientes tecnologías:
 
 ### Autentication
 
-*Firebase Autentication
+* Firebase Autentication
 
