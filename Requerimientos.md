@@ -1,4 +1,4 @@
-# Requisitos
+# Requerimientos
 
 ## Nivel 1
 * Crear un sitio web que consuma un servicio que proporciona el historial del indicador IPC (Índice de Precios y Cotizaciones) y muestra los valores obtenido en un gráfico.
