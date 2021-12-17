@@ -2,6 +2,8 @@
 
 Esté es un proyecto que fue creado para el reto GBM el cual consta de mostrar información general en su vista `/home`. Al momento de ser un usuario registrado podrás tener acceso a información privada.
 
+#Roles 
+
 Al contar con un acceso, se podrá contar con diferentes **Roles** los cuales son:
 
 * **Usuario:** La cuenta con este Rol solo podrá tener acceso a la parte de analíticos.
