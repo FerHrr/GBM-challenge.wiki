@@ -1,5 +1,5 @@
 * [Inicio](https://github.com/FerHrr/GBM-challenge/wiki)
 * [Requerimientos](https://github.com/FerHrr/GBM-challenge/wiki/Requerimientos#requerimientos)
-* [Repositorio](https://github.com/FerHrr/GBM-challenge/wiki)
+* [Desarrollo Técnico](https://github.com/FerHrr/GBM-challenge/wiki/Desarrollo-T%C3%A9cnico)
 * [Tecnologías](https://github.com/FerHrr/GBM-challenge/wiki)
 * [Despliegue](https://github.com/FerHrr/GBM-challenge/wiki)
